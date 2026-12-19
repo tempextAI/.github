@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Tempext AI — Systems infrastructure and local-first developer instruments">
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="14" fill="#0a0a0b" stroke="#222327" stroke-width="1"/>
+  <g transform="translate(72,68) scale(1.24)">
+    <rect x="16" y="46" width="3.2" height="10" rx="1.6" fill="#2563eb" opacity="0.82"/>
+    <rect x="22" y="40" width="3.2" height="22" rx="1.6" fill="#2563eb" opacity="0.82"/>
+    <rect x="28" y="44" width="3.2" height="16" rx="1.6" fill="#2563eb" opacity="0.82"/>
+    <rect x="34" y="32" width="3.2" height="36" rx="1.6" fill="#2563eb" opacity="0.82"/>
+    <rect x="40" y="26" width="3.2" height="45" rx="1.6" fill="#2563eb" opacity="0.82"/>
+    <rect x="46" y="35" width="3.2" height="31" rx="1.6" fill="#2563eb" opacity="0.82"/>
+    <rect x="52" y="28" width="3.2" height="45" rx="1.6" fill="#2563eb" opacity="0.82"/>
+    <rect x="58" y="22" width="3.2" height="55" rx="1.6" fill="#16a34a" opacity="0.82"/>
+    <rect x="64" y="31" width="3.2" height="39" rx="1.6" fill="#16a34a" opacity="0.82"/>
+    <rect x="70" y="34" width="3.2" height="34" rx="1.6" fill="#2563eb" opacity="0.82"/>
+    <rect x="76" y="41" width="3.2" height="24" rx="1.6" fill="#2563eb" opacity="0.82"/>
+    <rect x="82" y="46" width="3.2" height="15" rx="1.6" fill="#2563eb" opacity="0.82"/>
+    <rect x="88" y="50" width="3.2" height="8" rx="1.6" fill="#2563eb" opacity="0.82"/>
+    <path d="M 6,52 C 19,58 29,88 44,88 C 58,88 60,34 74,34 C 84,34 88,49 94,52"
+          fill="none" stroke="#1d4ed8" stroke-width="5.2" stroke-linecap="round" opacity="0.95"/>
+    <path d="M 6,52 C 18,48 26,86 40,86 C 53,86 50,14 63,14 C 74,14 82,50 94,52"
+          fill="none" stroke="#60a5fa" stroke-width="6.4" stroke-linecap="round"/>
+    <path d="M 6,52 C 20,56 29,82 43,82 C 56,82 56,22 69,22 C 80,22 84,48 94,52"
+          fill="none" stroke="#4ade80" stroke-width="5.8" stroke-linecap="round"/>
+  </g>
+  <line x1="232" y1="74" x2="232" y2="186" stroke="#27272a" stroke-width="1"/>
+  <text x="268" y="128" fill="#f5f4f2" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="44" font-weight="400" letter-spacing="0.01em">Tempext AI</text>
+  <text x="270" y="166" fill="#a8a7a3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400">Systems infrastructure and local-first developer instruments.</text>
+  <text x="1148" y="54" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.14em">TEMPEXT · OPEN SOURCE</text>
+  <text x="1148" y="218" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.14em">RUST · VERIFIED RELEASES · ZERO TELEMETRY</text>
+</svg>
