@@ -1,16 +1,16 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Tempext AI — Systems infrastructure and local-first developer instruments" src="./assets/banner-dark.svg" width="100%">
+  <img alt="Tempext AI — Systems infrastructure and local-first developer tools" src="./assets/banner-dark.svg" width="100%">
 </picture>
 
-Tempext AI builds deterministic systems infrastructure and local-first developer instruments in Rust. Public releases ship as verifiable standalone binaries and clean source crates with explicit user control and zero background telemetry.
+Tempext AI builds local-first developer tools and systems software in Rust. Public releases ship as standalone binaries and source crates with explicit user control and zero background telemetry.
 
 ### Open-Source Releases
 
 | Project | Latest | License | Summary | Packages |
 | --- | --- | --- | --- | --- |
-| [**wirepulse**](https://github.com/tempextAI/wirepulse) | [`v1.0.0`](https://github.com/tempextAI/wirepulse/releases/tag/v1.0.0) | `Apache-2.0` | Terminal internet speed and connection quality instrument with explicit payload budgets, loaded latency, local SQLite history, and CI/SLA gates. | [GitHub Releases](https://github.com/tempextAI/wirepulse/releases/tag/v1.0.0) · [crates.io](https://crates.io/crates/wirepulse) · [Homebrew Tap](https://github.com/tempextAI/homebrew-tap) · [Scoop Bucket](https://github.com/tempextAI/scoop-bucket) |
+| [**wirepulse**](https://github.com/tempextAI/wirepulse) | [`v1.0.0`](https://github.com/tempextAI/wirepulse/releases/tag/v1.0.0) | `Apache-2.0` | Terminal internet speed and connection quality tool with explicit payload budgets, loaded latency, local SQLite history, and CI/SLA checks. | [GitHub Releases](https://github.com/tempextAI/wirepulse/releases/tag/v1.0.0) · [crates.io](https://crates.io/crates/wirepulse) · [Homebrew Tap](https://github.com/tempextAI/homebrew-tap) · [Scoop Bucket](https://github.com/tempextAI/scoop-bucket) |
 
 ### Package Channels
 
@@ -31,7 +31,7 @@ scoop install tempext/wirepulse
 
 ### Release Posture
 
-- **Verifiable artifacts:** Every tagged release publishes a unified `SHA256SUMS.txt` manifest alongside standalone archives for macOS, Linux (`musl` and `glibc`), Windows, and FreeBSD.
+- **Signed checksums:** Every tagged release publishes a unified `SHA256SUMS.txt` manifest alongside standalone archives for macOS, Linux (`musl` and `glibc`), Windows, and FreeBSD.
 - **Notarized macOS binaries:** macOS release binaries and Universal DMGs are Developer ID signed and Apple notarized before publication.
 - **Memory safety & license hygiene:** Application and engine crates enforce `#![forbid(unsafe_code)]`, pin zero copyleft-only dependencies, and preserve verbatim third-party notices.
 - **Zero surprise network activity:** Tools never phone home, never embed update daemons, and never transfer test payloads without explicit invocation.
