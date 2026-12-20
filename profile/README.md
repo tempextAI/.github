@@ -31,7 +31,7 @@ scoop install tempext/wirepulse
 
 ### Release Posture
 
-- **Signed checksums:** Every tagged release publishes a unified `SHA256SUMS.txt` manifest alongside standalone archives for macOS, Linux (`musl` and `glibc`), Windows, and FreeBSD.
+- **Checksum manifests:** Every tagged release publishes a unified `SHA256SUMS.txt` manifest alongside standalone archives for macOS, Linux (`musl` and `glibc`), Windows, and FreeBSD.
 - **Notarized macOS binaries:** macOS release binaries and Universal DMGs are Developer ID signed and Apple notarized before publication.
 - **Memory safety & license hygiene:** Application and engine crates enforce `#![forbid(unsafe_code)]`, pin zero copyleft-only dependencies, and preserve verbatim third-party notices.
 - **Zero surprise network activity:** Tools never phone home, never embed update daemons, and never transfer test payloads without explicit invocation.
