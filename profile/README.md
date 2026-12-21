@@ -6,11 +6,12 @@
 
 Tempext AI builds local-first developer tools and systems software in Rust. Public releases ship as standalone binaries and source crates with explicit user control and zero background telemetry.
 
-### Open-Source Releases
+### Open-Source Releases & Benchmarks
 
-| Project | Latest | License | Summary | Packages |
+| Project | Latest / Live | License | Summary | Links |
 | --- | --- | --- | --- | --- |
-| [**wirepulse**](https://github.com/tempextAI/wirepulse) | [`v1.0.0`](https://github.com/tempextAI/wirepulse/releases/tag/v1.0.0) | `Apache-2.0` | Terminal internet speed and connection quality tool with explicit payload budgets, loaded latency, local SQLite history, and CI/SLA checks. | [GitHub Releases](https://github.com/tempextAI/wirepulse/releases/tag/v1.0.0) · [crates.io](https://crates.io/crates/wirepulse) · [Homebrew Tap](https://github.com/tempextAI/homebrew-tap) · [Scoop Bucket](https://github.com/tempextAI/scoop-bucket) |
+| [**wirepulse**](https://github.com/tempextAI/wirepulse) | [`v1.0.0`](https://github.com/tempextAI/wirepulse/releases/tag/v1.0.0) | `Apache-2.0` | Terminal internet speed and connection quality tool with explicit payload budgets, loaded latency, local SQLite history, and CI/SLA checks. | [Website & Docs](https://tempext.ai/wirepulse/) · [GitHub Releases](https://github.com/tempextAI/wirepulse/releases/tag/v1.0.0) · [crates.io](https://crates.io/crates/wirepulse) · [Homebrew Tap](https://github.com/tempextAI/homebrew-tap) · [Scoop Bucket](https://github.com/tempextAI/scoop-bucket) |
+| [**sudoku-race**](https://github.com/tempextAI/sudoku-race) | [Live Demo](https://sudoku.tempext.ai/) | `Apache-2.0` (upstream Rattle) / Tempext | Matched 4-engine systems benchmark comparing Rattle (AnTT machine-checked proofs), Rust, C++23, and Go on the same native `x86_64-linux` container CPU, with Daily UTC scorecards and side-by-side source inspection. | [Live Benchmark](https://sudoku.tempext.ai/) · [Source & AnTT Proofs](https://github.com/tempextAI/sudoku-race) · [Measurements](https://github.com/tempextAI/sudoku-race/blob/main/rattle/examples/sudoku/MEASUREMENTS.md) |
 
 ### Package Channels
 
@@ -38,4 +39,4 @@ scoop install tempext/wirepulse
 
 ---
 
-[tempext.com](https://www.tempext.com) · [Security Policy](../SECURITY.md)
+[tempext.ai](https://tempext.ai/) · [tempext.com](https://www.tempext.com) · [Security Policy](../SECURITY.md)
